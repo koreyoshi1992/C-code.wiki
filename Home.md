@@ -1,5 +1,5 @@
-Welcome to the C-code wiki!
-`class String
+``
+class String
 {
 	public:
 		String(const char *str=NULL);//普通的默认构造函数
@@ -63,4 +63,5 @@ int main()
 	String c(a);
 	c=b;
 	return 0;
-}`
+}
+``
